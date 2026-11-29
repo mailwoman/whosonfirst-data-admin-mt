@@ -9,7 +9,20 @@
     "geom:bbox":"14.20089,36.05767,14.20089,36.05767",
     "geom:latitude":36.05767,
     "geom:longitude":14.20089,
+    "gn:admin1_code":"50",
+    "gn:asciiname":"Ghonoq",
+    "gn:country_code":"MT",
+    "gn:dem":121,
+    "gn:elevation":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11856608,
+    "gn:latitude":36.05767,
+    "gn:longitude":14.20089,
+    "gn:modification_date":"2018-04-17",
+    "gn:name":"Ghonoq",
     "gn:population":76,
+    "gn:timezone":"Europe/Malta",
     "iso:country":"MT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85686995 (San Lawrenz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11856608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11856608"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895049021,
-    "wof:lastmodified":1795735226,
+    "wof:lastmodified":1795932918,
     "wof:name":"Ghonoq",
     "wof:parent_id":85686995,
     "wof:placetype":"locality",
